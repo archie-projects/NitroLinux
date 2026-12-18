@@ -25,7 +25,7 @@ A NitroSense-style control app for **Acer Nitro laptops on Linux**: performance 
 
 ## Install
 ```bash
-git clone https://github.com/<YOUR-USER>/nitrolinux.git
+git clone https://github.com/archie-projects/NitroLinux.git
 cd nitrolinux
 sudo bash install.sh
 ```
